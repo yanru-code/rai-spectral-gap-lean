@@ -1,0 +1,1526 @@
+{
+ "modules": {
+  "QFaceCoordinates": [
+   "483de9f992f339127a4ebca4ab1959676f9b42c66dd65d515443efabeff6fc4b",
+   1,
+   "research"
+  ],
+  "MPSWordNesting": [
+   "145d1813517db863b9d2b3d86eafc209c317dcc55b5975a3451307f4a111071a",
+   6,
+   "research"
+  ],
+  "QICLean.Algebra.Matrix.MatrixAux": [
+   "6935b774637a3a4102741f455d126db738694eacf40a5101faaa224718ce6c15",
+   0,
+   "support"
+  ],
+  "PSDTraceSupport": [
+   "ab4f230c12476c1f661c564a6b63beb2060c7465eafb760a59ffc4da2d086d6b",
+   22,
+   "support"
+  ],
+  "QICLean.Analysis.Optimization.ConicProgram": [
+   "bb036da23f6944e6383a97152488044f83a6a36927bdd87f6f1e1af781ee214f",
+   0,
+   "support"
+  ],
+  "QFaceAlgebra": [
+   "591d2f540fae99424f402d79f868d2594ed6fc4926af543699b85b3eb18a86ad",
+   8,
+   "research"
+  ],
+  "MPSSourceBoundaryConvention": [
+   "af721470ea9f870638e5780ddb96e4c074c70fb7145002e635f198452877e18f",
+   2,
+   "research"
+  ],
+  "MPSWordSpan": [
+   "98c10cf7be00c3226d37419f081c1428face5e9d14e21eb9e798a9244137722a",
+   2,
+   "research"
+  ],
+  "QFaceFrobenius": [
+   "40ab7ab49436f11f0756647ec79a10cf774e73119844cb1c5998cc1786b7caa3",
+   1,
+   "research"
+  ],
+  "MPSKroneckerPositivity": [
+   "c3f501deee7826e70be016c2368876a561f35c098f44726747d12d1cd7df144c",
+   2,
+   "research"
+  ],
+  "QFaceBoundaryBounds": [
+   "f3ac72d19c4abe8088bde4813e0f01f510998af9b936afd103ccf5251b6e5f8c",
+   5,
+   "research"
+  ],
+  "NormalizedConic": [
+   "f76f0bf1a7aaeedbd357020e89bad50f873ace9d7cc41f2323cca0c26bf68e9e",
+   3,
+   "research"
+  ],
+  "MPSIntersection": [
+   "621349861d8ca7357defeddfd863ce1e016a8351af7754af08d30c642e589f6b",
+   4,
+   "research"
+  ],
+  "MPSMatrixFamilyRigidity": [
+   "c6f18ad458865d17fd676999e3aa604eacba04b9330e27d0449f5174d047cad3",
+   1,
+   "research"
+  ],
+  "QFaceHermitianCone": [
+   "55e29d0adbd0d9cc1b72266a05613cdb11b41c443e726931f3e66d1d99ebb864",
+   3,
+   "research"
+  ],
+  "MPSFiniteChoiAmplification": [
+   "c7f22fb6e62cd73296fbe7f1541153fa6bc415b0b878ce48eec302226c77f8f8",
+   4,
+   "research"
+  ],
+  "MPSBoundaryTensor": [
+   "556430c03dedf743c857b32d7e8f836880b2319088e8303e057f95c5b8b47e3a",
+   9,
+   "research"
+  ],
+  "NormalizedCompact": [
+   "c3f8ca57c571a3c0465c99ef8664460aadf901ee04acf6f3b67a08e0c46cb5f9",
+   3,
+   "research"
+  ],
+  "NormalizedIdentity": [
+   "aa99e840c4f679ba27c1dfdd34b6f477f5481689a1471b99e779984b1080ad52",
+   2,
+   "research"
+  ],
+  "QFaceIsometry": [
+   "da7b46890d353ec4d63dfcc97d0aa1d5d68584b0cd803cd7230438b5c840da6d",
+   5,
+   "research"
+  ],
+  "MPSWordEndpointChoi": [
+   "777505b51ae07ebbe466a6eca01ca08fc17622baab30ba2348f80abaf59e66c1",
+   6,
+   "research"
+  ],
+  "MPSGroundProjection": [
+   "aa53b457394b6347f92199400ec3fef8e3cf31ced0802da2a2d052ba7694dff6",
+   9,
+   "research"
+  ],
+  "MPSCompactInvariantFixedPoint": [
+   "5038445d166cf12c60e31c8a9a2d367c708e972ae338a6bc5a5e77efbe5babb7",
+   3,
+   "research"
+  ],
+  "NormalizedSlater": [
+   "0130f384962991cc5d2fa7f5f3d86fa530a37b7dfbc78fd5907484b72a3af5e0",
+   1,
+   "research"
+  ],
+  "MPSRelativeChoiOrder": [
+   "eccbfa0d2376629d0d65c8e409d2dce2daae25807f704f76a3d76ddbd89a1402",
+   5,
+   "research"
+  ],
+  "MPSGroundProjectionTransport": [
+   "f25ef46e3ad32a8f5764f3224ea8e591007ee346f4908af579496fa92a84a829",
+   1,
+   "research"
+  ],
+  "MPSLocalEmbedding": [
+   "a5c8479873d1c9a9f7eb188b32f2888a1766bb2b9652f01527676a941ac9dc30",
+   3,
+   "research"
+  ],
+  "MPSMarginals": [
+   "3050e9c1f52e91fb50438b3a5c56d49ee875590e193dc35d44e0f5d63821af16",
+   2,
+   "research"
+  ],
+  "MPSProjectionSize": [
+   "1879157d6de2bcdc5a36c9d28bdfe6367ea595605a2c93a7569a165395f54bad",
+   2,
+   "research"
+  ],
+  "FaceSlater": [
+   "72b9bd8688caf835046745d58de3f4d29540d2f748d39c9b9631d46dcbe30f11",
+   6,
+   "research"
+  ],
+  "MPSDoubleEndpointChoi": [
+   "8cd1ce751e9d59e8630bc47a073912be0905ed4cfb041f84038395fe98588db5",
+   4,
+   "research"
+  ],
+  "MPSLocalParent": [
+   "8e7abe51a2b72d3facaf4370a1c213c3a7c44fbf03d28f225f1f2708b481592b",
+   5,
+   "research"
+  ],
+  "MPSProjectedConsistency": [
+   "9b39fadccebcffee462480695c2229e75ce781f744d683430d4b4df014a51bf8",
+   5,
+   "research"
+  ],
+  "MPSInjectivityEquivalence": [
+   "c266972712bdba383de56469887a540870a1c734bb0fdccf4ff951335008eefb",
+   4,
+   "research"
+  ],
+  "FaceDualReturn": [
+   "ae93054a66ee282d9201a2166682d429240c1b8a44d1643ed196e9d3d538f9d3",
+   5,
+   "research"
+  ],
+  "MPSCanonicalKernel": [
+   "e902774e169f52b3a18dbc7400b8dfaf0da1fd0466e3944b0f79d8c5d9d579a7",
+   5,
+   "research"
+  ],
+  "MPSPositiveBlockInjectivity": [
+   "c811d2d0e3b26067e7dd09821dbdd689f1be298b5d62a6b843a59dc87eb9fd79",
+   2,
+   "research"
+  ],
+  "FiniteFaceCertificate": [
+   "e991f23557f489010e058bf784f6e052a1e2fcf781626d9f48dcfec69208bf04",
+   1,
+   "research"
+  ],
+  "MPSRawFiniteSlater": [
+   "2e23e76c354ddaadc0b0bb0f4870f4ee599f6b78f15ecff5df37fd09e44152d1",
+   3,
+   "research"
+  ],
+  "MPSCanonicalLowerBound": [
+   "38c9b1ff77cb77f95d2f12da8129b5fd13fac5136d0d0a20f81fcea83c42c8c2",
+   3,
+   "research"
+  ],
+  "MPSFaithfulDensity": [
+   "c88ef5093044eec4f359db6613a0513b6f148648564c1deff17d613c4dab08d2",
+   6,
+   "research"
+  ],
+  "FiniteFaceBeta": [
+   "bb468893498a8cf6746e41f1381173cc79d87ad1b7e2fb94e7d7e456356532ce",
+   3,
+   "research"
+  ],
+  "MPSCanonicalDensity": [
+   "818d3ada954cbb98bcb62b6bc5e02bceb71bed9ab9dc4790a276e07beb45b234",
+   3,
+   "research"
+  ],
+  "MPSOpenAtLength": [
+   "0b13e9082c05e863c583bcc6e5b583e3eddcb13dcbb0a1f63bbc4a15baef6814",
+   5,
+   "research"
+  ],
+  "MPSPhysicalEndpointMaps": [
+   "4048053d9efd650274b282e0e266d7054a74699cdf53a43153a73e8653fe749f",
+   6,
+   "research"
+  ],
+  "MPSBetaOptimization": [
+   "5862063aaaac34f28834bf0f5a4a98bdda8fc168a7cfcecdcb3c9903ad38a419",
+   7,
+   "research"
+  ],
+  "MPSFixedPointFaithfulness": [
+   "860c79bfb995e6034e64a8a12491cb00e68333112b40f045cbf6307ce6eaeca7",
+   2,
+   "research"
+  ],
+  "MPSPhysicalBeta": [
+   "37ec7cbab9d6e7126b8f92687ed9bb43762301aff1578327cb1274e585dd63cb",
+   4,
+   "research"
+  ],
+  "MPSBetaStrongDual": [
+   "698118984e7b64fc516b39366fffb76269fd397fde0a1905b427bfe461a8e58b",
+   2,
+   "research"
+  ],
+  "MPSCanonicalState": [
+   "19ce872190d4634d6dea1384a78b47e5846afb36fcaf0f62218558447fa9e827",
+   6,
+   "research"
+  ],
+  "MPSNormalizedBeta": [
+   "90037d0b5b6653729313164e6bba073116baafc3e2148de51fb6b3ee140f7b42",
+   4,
+   "research"
+  ],
+  "MPSSimilarityGauge": [
+   "fbd31f605d12ed8565c32b0484dc0b34076458ede8d8db935e066fa85a9bc143",
+   4,
+   "research"
+  ],
+  "MPSRawBounds": [
+   "8fd5e3a50470a5797dcdd42015ef68c4b4c1adfd8ac9cd515793b0eb59af8f1b",
+   3,
+   "research"
+  ],
+  "MPSGaugeNormalization": [
+   "d2fd4f7e9d651f58f06b9efa1aad4ca0bccbab98b5a1b32d9b5de217aad63a3f",
+   7,
+   "research"
+  ],
+  "MPSManuscriptCoordinates": [
+   "f65197539aa757943b8e0df4aa2e40ce8ae54b1f412c8052d30dc658a21037fd",
+   8,
+   "research"
+  ],
+  "MPSUnitaryGauge": [
+   "9c3f65acf10a5a0c425027662107662cd063c91a02f58956bf8f1f2114c4b20e",
+   2,
+   "research"
+  ],
+  "MPSManuscriptBeta": [
+   "c0b7e80a1461d97f4d4b304b404c5c48e3432f02ac292e66284c0833749a0170",
+   7,
+   "research"
+  ],
+  "MPSStationaryExists": [
+   "23413d9cfb0043c1caf8676eb4250f1863d3a6f51e6cade269e16e7038964838",
+   8,
+   "research"
+  ],
+  "MPSDefectTransport": [
+   "048b287ceddf4ffdba4fb2e94f32de04205d2032d47cc31d768454caa575669e",
+   5,
+   "research"
+  ],
+  "MPSForwardEigenFaithfulness": [
+   "719e2ffe5049f8a4fa5fb49cc2ca65339e0d12fdd80ca162cba60f92a3bb4322",
+   2,
+   "research"
+  ],
+  "MPSLocalFunctionalIdentification": [
+   "519da4e96d819151976cd54f26cb5bb7318dfe4fb89db498c472ef49b7ce4ff5",
+   6,
+   "research"
+  ],
+  "MPSPerronNonvanishing": [
+   "a9be3719108bb6ba76b792311cef10014f64f1da16eba34a449e5910c1eecd85",
+   2,
+   "research"
+  ],
+  "MPSPaddingTransport": [
+   "88ef9cfb0ede789df34cd7673f00653155cd08f35fe6abe3c6fd27c5e2e66239",
+   5,
+   "research"
+  ],
+  "MPSCanonicalWitness": [
+   "89ba5a2b7bcf4a01730901b08d4b8e29fd7f6372782d66512484ef4483e41b7e",
+   2,
+   "research"
+  ],
+  "MPSFixedBufferBound": [
+   "aa8318f957b60faea4337f7673be812d3e1b1913f12792345dcd593b95ecde3c",
+   6,
+   "research"
+  ],
+  "MPSCutProjectionAlgebra": [
+   "29b4fe73e14d045ae533c234bf2b27c0d918ab6eda9afe74081c6286f0aeb0e7",
+   4,
+   "research"
+  ],
+  "MPSNormalizedBuffer": [
+   "2ef981d822db85e2ea2a4220270aca89c49e870f26ef9f4c5828cb0c61dd3e7b",
+   7,
+   "research"
+  ],
+  "MPSCutMomentBounds": [
+   "d62380c648fa4f4b3ff2ddba38f098a282f721dfc42d0896f0b192f47cea2dc3",
+   4,
+   "research"
+  ],
+  "MPSRightBufferBound": [
+   "98c7f441d71f9df04dc3f89cdf145fa21a07bc0090ca07664b8076b3640eceb9",
+   5,
+   "research"
+  ],
+  "MPSBufferGroundSupport": [
+   "2d75a39e1ce1b9da9297d1236bafa439bc8f25029d295666cdc2220b616b9af5",
+   7,
+   "research"
+  ],
+  "MPSBufferProjectionAlgebra": [
+   "ec10631d18aa9cdad32fee00699bb25471c03b61408bc846c41a68dec07afe4c",
+   8,
+   "research"
+  ],
+  "MPSZeroWitnessLocalFF": [
+   "48f77779b6ac4db88de95a05f836cbcca940834d3f25ad8a70525c0f3071351d",
+   5,
+   "research"
+  ],
+  "MPSTensorBlockPlacement": [
+   "e5ce5d817fe17dfada3e926e1889542132e209ee31fd2778c2b1a6fd39d68104",
+   3,
+   "research"
+  ],
+  "MPSDisjointPadding": [
+   "d93b3dd29eade9cdd512c654e6a884a997851afa8502bb41e948aa6cae6664e1",
+   6,
+   "research"
+  ],
+  "MPSActualBufferGeometry": [
+   "862373e5cd06a6797d41b4796067e7c201a01148fa08e094213840fd1fad6bcd",
+   5,
+   "research"
+  ],
+  "MPSPhysicalCutDecomposition": [
+   "5b00d6fb027dd71d347b8dfc9e366c86c3da5453512abdf1acf235452389c636",
+   4,
+   "research"
+  ],
+  "MPSPhysicalWindowLocalization": [
+   "f54123a5030934f33ef83c599309ea8c7d7560a2b8642bb630620ab134e1330a",
+   5,
+   "research"
+  ],
+  "MPSPhysicalBufferAnnihilation": [
+   "ca6536760ba83a6a1aa08c7ae52deefbd3b54a052ab06c565ac67552360a41a7",
+   5,
+   "research"
+  ],
+  "MPSAuxiliaryShiftPropagation": [
+   "4b60fa522d3ddfa3ed2e422284e7c9fc3586d24df66b89930ba5ace100c09b03",
+   4,
+   "research"
+  ],
+  "MPSPhysicalCoreCommutation": [
+   "8ff79af42c112a7c78aab366bcc222135d1359746ac75585b471c1601d52c693",
+   3,
+   "research"
+  ],
+  "MPSActualCutMoments": [
+   "b28c81e916c7699d946b01a58dcc92530fbafe9a373c01daffbac75a2459b33e",
+   1,
+   "research"
+  ],
+  "MPSFiniteStateExtension": [
+   "057f9c89de88d12c811bd584a6ddd63c293b0a2646e5a96c2aa9486959ac5c43",
+   5,
+   "research"
+  ],
+  "MPSCenteredDensityCompactness": [
+   "468b962a66730be4fa291df8a21c203e37facd48762c9d48f0034e522d00c45d",
+   4,
+   "research"
+  ],
+  "MPSCenteredMarginalChannels": [
+   "0a61343c5ce130bdf58647298696d3c2e29b698e19fc13d6dc9db4399dc19503",
+   6,
+   "research"
+  ],
+  "MPSCompatibleFiniteTower": [
+   "99aa470d79d5302f32fc8d3cac217c4239edff3899014f2d4ebc8bd0cfeb915a",
+   5,
+   "research"
+  ],
+  "MPSOBCDensityFamily": [
+   "756f5dd01f2569ab3835e5db856a5f3e7c36052e67da92527b90c300f88b7af9",
+   6,
+   "research"
+  ],
+  "MPSOBCMarginalFF": [
+   "5628358872945aa49c7b4a75d1a1fc63518bd89b11968c5a87b6f963e56ef5ef",
+   5,
+   "research"
+  ],
+  "MPSParityCenteredOBC": [
+   "22882de6d0645d0d73c47fd018941fe70d1c9ab0671e11d5c84e5da35df12236",
+   7,
+   "research"
+  ],
+  "MPSActualOBCCompactLimit": [
+   "ff94827e7c03d809896b2bad4b46045504a7aa1e2496dfd9d775c01905726724",
+   4,
+   "research"
+  ],
+  "MPSRawZeroStateALimit": [
+   "017c43ce805bf682b0810d4285cc5e5eee5f57c8f8355938df14f591bfd744ec",
+   2,
+   "research"
+  ],
+  "MPSLocalStateFunctionals": [
+   "3fbdb11d9fdb309c0eac96abf99fef6b38a5bb02094aea7e3f29e7c4f88eddc0",
+   6,
+   "research"
+  ],
+  "MPSLocalStateOperatorBound": [
+   "d212d75428cdc2129bc5fb98de10b62ce35ab28079d6049c26ab89bb63fa1b48",
+   2,
+   "research"
+  ],
+  "MPSLocalExcitationPreparation": [
+   "b265d826c5a9102cf354eccd1055e5749496591c770a293d473540458fd19532",
+   7,
+   "research"
+  ],
+  "MPSLocalStarAlgebraEmbedding": [
+   "40c46a18e27510d94ad39f26b8c4497ac3395384b94aedbd73fb43e0d523842c",
+   4,
+   "research"
+  ],
+  "MPSWeightedOrthogonality": [
+   "3fcfefdfd1e0ea07324f3cbead70ff78601b573284c7d96aec4674847fd984b7",
+   1,
+   "research"
+  ],
+  "MPSPurificationNorms": [
+   "16219239dc8b11813baf85afdcdf3ed04d0611169f7af47d050f771b2c93238e",
+   5,
+   "research"
+  ],
+  "MPSWordCPMinorization": [
+   "622fcb7de177b6789cd3545d4246227705d58fecb1d4c219080bfa66809d6c4d",
+   6,
+   "research"
+  ],
+  "MPSLocalAlgebraicLimit": [
+   "7a3b1995df76bcad4e20cf9dc09663c98b7763d35b999eba88d47b663f727a5e",
+   7,
+   "research"
+  ],
+  "MPSWordChannelIterates": [
+   "b60568c672099ee593802ba805493f48a84a88e47999a7f82ea4264d210d3ee3",
+   9,
+   "research"
+  ],
+  "MPSQuasilocalCompletion": [
+   "7a0c463ff8627ce95f911ad9d100f73d10e7f36b860c20ebeecbb5ecafb65018",
+   5,
+   "research"
+  ],
+  "MPSCPPowerTrace": [
+   "025888dd25f547665b6c69ebe366cd25c32edf4ede0c13d79a1d1b589b21c512",
+   6,
+   "research"
+  ],
+  "MPSCPResidualIdentity": [
+   "a3eb62d28e892e36b13cfd335a83e2b85b28429c036e53581b7c88029b5ee142",
+   4,
+   "research"
+  ],
+  "MPSQuasilocalState": [
+   "76f17c4cb13e67bd24e84d6feb2346567b86f1e60612c8ef48df2a0d6cd336cd",
+   8,
+   "research"
+  ],
+  "MPSRelativeGramResidual": [
+   "5fc5443649e5585fea499b3b677e0bb881a2a0eea97ca07697c70bd5efbbac40",
+   1,
+   "research"
+  ],
+  "MPSQuasilocalFFUniqueness": [
+   "e729366275c9fa3216ed4205703d0fc2e3bf7492693e920ed5a944bea0aab05d",
+   5,
+   "research"
+  ],
+  "MPSActualWordGramMixing": [
+   "dec2ffc41b6834eeeabf4e65466d4a0f3d9b10e52f39c0b6cc82dea861acab12",
+   6,
+   "research"
+  ],
+  "MPSActualOBCLocalConvergence": [
+   "c3fc7c662fd0ce7a299a9a0e78c97a2886f7f320b084d415f228a2bbba643193",
+   5,
+   "research"
+  ],
+  "MPSPairedChannelOrder": [
+   "69a2e21582dd6c48e11396038dabdc56f54050a407509d290f488f86a6e48e54",
+   4,
+   "research"
+  ],
+  "MPSCenteredBlockPlacement": [
+   "a0c2cfaa6ffa87c3bd1039983421d7740242b429d0abc1c92685b4dd81e7ff76",
+   4,
+   "research"
+  ],
+  "MPSUniformOBCObservable": [
+   "668d2cbd6e19783baf1329fe6ebce48a83c094240d345458f483a99ae48d4c39",
+   1,
+   "research"
+  ],
+  "MPSActualEndpointMixing": [
+   "076efbab88701fdf1ee6f415292193f68c044e09708de70349a00249262aa49a",
+   6,
+   "research"
+  ],
+  "MPSCanonicalQuasilocalState": [
+   "ed314a4ac121b2aa5ae8cc6cd9e0b7e4fd4418fe0792911234dcaba184fa445d",
+   7,
+   "research"
+  ],
+  "MPSCanonicalWhitening": [
+   "cb1a10bea9daff1adf2a1e255f757773cefcf145348cba6d9d67541e7fa77317",
+   5,
+   "research"
+  ],
+  "MPSActualGNSRepresentation": [
+   "695dd783f69e647df18e1b0e1613f5bca0584c9977abebdf7df86cf1b212b398",
+   9,
+   "research"
+  ],
+  "MPSCentralDefectConvergence": [
+   "cd12803cb9fd999cc00803b9f059df62126d59dc833a68425db5018d951cc907",
+   3,
+   "research"
+  ],
+  "MPSRepresentationData": [
+   "ed8a813b7eafc2819519770725cf5ef083f4ef1a9e66a6b1947830f6d70fb800",
+   1,
+   "research"
+  ],
+  "MPSWhiteningPullback": [
+   "959c47a12c4d1de45e66cbb3c1af85f9c39cadcf26cd8135ed94729aec760aaf",
+   6,
+   "research"
+  ],
+  "MPSGroundNullExpectation": [
+   "883bc39b4ca0865f4df8f2bac31c566687366f46e1f5a9181b72913e3e4cfc69",
+   2,
+   "research"
+  ],
+  "MPSRawScaleLimits": [
+   "48edd446cad72c03d712d2cbc492ae3485e6b0b9a94cfdf3bef4c1abf5b0fe98",
+   4,
+   "research"
+  ],
+  "Gametheory.Scarf": [
+   "63ab66afbebd5916833dfc9abfed9a770708b2fd03ac7e5228da0eaa46c5076a",
+   1,
+   "support"
+  ],
+  "MPSScalarTensorGeometry": [
+   "0f0f4914c496c55eaeb25e1d7d0b64446145aae43eb82fa7cb73e20674433b19",
+   4,
+   "research"
+  ],
+  "MPSSourceConjugation": [
+   "d4fe6f98fdcfe8a289b3793a19c8fa4294c22bb671f028b3866aba30cc1f6713",
+   3,
+   "research"
+  ],
+  "MPSWhitenedGroundProjection": [
+   "381cc9f0ac91f0a66122a5fc4b1f6f352164fabffedcd2832154e1c56ebd77ac",
+   4,
+   "research"
+  ],
+  "MPSBufferWeightLimit": [
+   "b9fd5ae24e28129e19c49d90705dc969a4e9b27950cee2e1b2ae113dc81c8b88",
+   1,
+   "research"
+  ],
+  "Gametheory.Brouwer": [
+   "57261a740ef30d9f1dd8d4fa08128944dfec81b661bd409d87d3418f2f8b5671",
+   1,
+   "support"
+  ],
+  "MPSSourceSpectralNormalization": [
+   "f6a0640881b79a8e6fe2107a8dca4af5aecaf102b188a3ec9ff12b95b2227f11",
+   2,
+   "research"
+  ],
+  "MPSTwoBufferWhitening": [
+   "3e7344df67a72cef2f6091e5832c8a541fc6b3893b80a5c1602c5d27b2e89a60",
+   8,
+   "research"
+  ],
+  "MPSUniformCentralDefect": [
+   "b7d502a3b89a062c43f351474966e9207711f28bc9e63a58eeda5f14e9f32db3",
+   1,
+   "research"
+  ],
+  "Gametheory.Brouwer_product": [
+   "acbddb08a3ecfb1a76b459f68e60c62e40eeb727aa0bb071d8c16e8c18b92057",
+   1,
+   "support"
+  ],
+  "MPSPhysicalFilteredPullback": [
+   "5141a4b3294d700e5c550f948e5222311711250fc605c37b9dff01cb7f9fc2eb",
+   4,
+   "research"
+  ],
+  "B22BrouwerProduct": [
+   "5fe9faa542909cfe20702387007a2a529afbd5504b5fd5ca537e0be88bc578f4",
+   1,
+   "support"
+  ],
+  "MPSWhiteningTensorFormula": [
+   "89bda58272792d4cdd890adfd60f0bab56b1b23201f747d9a2870a23d8ed24d3",
+   4,
+   "research"
+  ],
+  "B22CompactConvexFixedPoint": [
+   "5fbe3c243e1856f84b41eeedaa56542a44e88b642f39d9172cf4406a069f5b60",
+   1,
+   "support"
+  ],
+  "MPSAuxiliaryBlockRigidity": [
+   "77472ebdfdd30c22fedc53f47d9f6ee0810f6e4d3f3ba3f10c449af1d9f766ae",
+   6,
+   "research"
+  ],
+  "MPSPhysicalConcatenation": [
+   "925f0412e5fce44b353f55b51cbad7e2d233a69575d7deaa644275f01858027e",
+   2,
+   "research"
+  ],
+  "MPSPhysicalEndpointCompression": [
+   "87a5e5786590aef2d2e56863ea6869a0b2db03d43a730f982b4f8570b9fcf74f",
+   9,
+   "research"
+  ],
+  "MPSPositiveEigenvector": [
+   "6c8e616aa79059f70fc12ce7795dd8fc53627fa2cdd460bc354c1eb2b402134d",
+   1,
+   "research"
+  ],
+  "MPSAuxiliaryPaddingDescent": [
+   "cef3fad2869c60138df293c80f005dc2790201327945ad595154621a1bb49c07",
+   5,
+   "research"
+  ],
+  "MPSLimitChannelForms": [
+   "a1e82083bea4b8b6dfdd213f31b5181a41ac1e3c3f66f39a9db02e58cc9cadc1",
+   5,
+   "research"
+  ],
+  "MPSPhysicalGNSPreparation": [
+   "d8f5695310a826fc1d89d85e0d660fb4e465c29b9f7586cd96349fae7ddda6cc",
+   6,
+   "research"
+  ],
+  "MPSRawBufferReparametrization": [
+   "c760982a61a34fddc2fd29aa3c9601f73b0068362d546df03b2d88d134c471d2",
+   3,
+   "research"
+  ],
+  "MPSForwardPerronExists": [
+   "4b13dd55aba9ce711fddae7e2f157b02d6982ffa6a173242126bd6f3766d8d7c",
+   1,
+   "research"
+  ],
+  "MPSWhitenedLimitForms": [
+   "24e80503b0144ecd881e8e29b4a0e9b47c31a6686e20b7b5a54847a88400e7b9",
+   3,
+   "research"
+  ],
+  "MPSPhysicalGNSOverlap": [
+   "104e279139df4e1e70fcabe9901c8956618f0b4967d47d5d2869c6565410d0a2",
+   2,
+   "research"
+  ],
+  "MPSBareCanonicalWitness": [
+   "6c2aeedc7c3aa1b4f9b13ce4280c406018e6e6b3dab9ef5e1a2e8bd6779b567d",
+   1,
+   "research"
+  ],
+  "MPSCommonLimitIdentification": [
+   "cd31dd30e5892f293d4475a0a00b50fe8833c54051574569bdf681db95966a6f",
+   5,
+   "research"
+  ],
+  "MPSPeriodicPhysicalOperator": [
+   "923d22d330e17c9e3dd4712e9d0b3bd780494f855fec4e23b5014a0830ead8d7",
+   6,
+   "research"
+  ],
+  "MPSBareTensorState": [
+   "d56ca1ce4e62b4243a24a1f28614bfb4c3c4fd282316d2856c74f97057847ab1",
+   3,
+   "research"
+  ],
+  "MPSActualOuterTrace": [
+   "43e4b4c0f2e784e5ddbede4f5f57818cee06f7adab72aa0504b496bd29db41bd",
+   6,
+   "research"
+  ],
+  "MPSFullKernelSpectralGap": [
+   "2683656cdcccd55c801bc7ed6e332b079050563ef78e052423710f4179f94c8d",
+   3,
+   "research"
+  ],
+  "MPSPeriodicMPSZeroState": [
+   "bfaf7b7d673c2032fe85a4079b0880f3b42b48ea7f58ace4357d46e59ec48ca8",
+   4,
+   "research"
+  ],
+  "MPSPeriodicWindowGeometry": [
+   "9318aeb853842c9099f949b51462b988148a1670c447391b54ed534a587021dd",
+   5,
+   "research"
+  ],
+  "MPSRawWitnessWhitening": [
+   "cf6efecbaa010a1cfb49337d3d1cf50a1a4fbdbaac7e5c48d98e532dcbb461f6",
+   5,
+   "research"
+  ],
+  "MPSTwoBufferMetricControl": [
+   "21bffee6dd76fa85286e211118bf61833af1a2d6bbd7162ce1569ad52cdf5547",
+   5,
+   "research"
+  ],
+  "MPSTwoBufferPhysicalCompression": [
+   "0527183d5087dfc9e7c3e01a8bda047dd651e117f48400be81a288394f0213cb",
+   4,
+   "research"
+  ],
+  "MPSPositiveSpectralGap": [
+   "9b78f136a5673f040b741fa4062526240cf4803904426b3c4ae279309b900293",
+   3,
+   "research"
+  ],
+  "MPSPeriodicGroundExistence": [
+   "2ffb778106281490cd625709c3aa86525d5e242bd8ce8e71f007dc4b016e5622",
+   5,
+   "research"
+  ],
+  "MPSPeriodicOBCRestriction": [
+   "f1efc86306cdebb94a8d8d2ac31ffe9d16e43e7998c71194229220f54c08c4f6",
+   3,
+   "research"
+  ],
+  "MPSRawWitnessTauBounds": [
+   "647e4b11b89890b79909254b3fda11809eedf6fd31affc8edc7ae83af519866a",
+   3,
+   "research"
+  ],
+  "MPSArbitraryCoreCPCompression": [
+   "2e89dca2c7c7b52373764da6d3793f20fb597f82551c7d07c265488af1be1bb4",
+   3,
+   "research"
+  ],
+  "MPSPeriodicLiminfGap": [
+   "6282dc6f3411cd2c916830148caae1536a9c3342f6383920f752e6a741218c58",
+   4,
+   "research"
+  ],
+  "MPSKernelCompressionBound": [
+   "3076bf77e2d4de32ed2ab9904f8e9647e149bbc87157293e7ddabc864fd1dbb2",
+   2,
+   "research"
+  ],
+  "MPSPeriodicSeamLocality": [
+   "1af00cc3f932191857be0d90a80c3427bb3b74ad788c56f609376ce986c75230",
+   5,
+   "research"
+  ],
+  "MPSPhysicalCoreWindow": [
+   "1acbc0839069fe3d585254a6910aa22c23938d9182fc603c25b180a12d02fd6f",
+   6,
+   "research"
+  ],
+  "MPSOriginalPeriodicGap": [
+   "1a624010c01735f31cd24f4ca7548667cfb870e4847c3bc9733c129db791b7c7",
+   5,
+   "research"
+  ],
+  "MPSFullPeriodicKernelCompression": [
+   "10b69243799e4919ad9e2b959d02b5ca6dc597570ad7c6a300a92e5b3593b9bc",
+   3,
+   "research"
+  ],
+  "MPSDisjointPhysicalWindows": [
+   "ce9450766ac3c2d423da25bef79505face6149ef1f744f3ee95f38b2327cb8e9",
+   3,
+   "research"
+  ],
+  "MPSPeriodicEnergySeam": [
+   "74b4d56e6ab61d4a371a5bb9db4471fa0656e9b1321d94015abb38c2d63e0a80",
+   4,
+   "research"
+  ],
+  "MPSActualInterfaceCompression": [
+   "ec28b794642f8a3dfe8ede03c8931702ae5da599282fd0cf9392508a7d698b89",
+   6,
+   "research"
+  ],
+  "MPSComplexKernelCompression": [
+   "bc6c1a1813cf58056321d626bcadf18a0643d4cba87d99e2c8885997cfbdf49b",
+   8,
+   "research"
+  ],
+  "MPSFullHamiltonianCPCompression": [
+   "467c3051a6a7e262f47e36bd45992879d0ed01576e6a8d4909e7c07fbb896b89",
+   4,
+   "research"
+  ],
+  "MPSOddPeriodicPlacement": [
+   "db5a8eae841e027b37f86d08fad2dea3c719d6b178cbe9adb295d74d32b3db86",
+   4,
+   "research"
+  ],
+  "MPSPeriodicGroundStateLimits": [
+   "4592522d8dde2a0f5c2dd73278b133631636b3dca491bd1e03e943e105215344",
+   5,
+   "research"
+  ],
+  "MPSCommonLimitEnergyOrder": [
+   "b786731a8fee1a2fad7d47d2d572e3a1c5541cdc49b3e477cf893cd0177144c6",
+   4,
+   "research"
+  ],
+  "MPSLocalEnergyCommutator": [
+   "6a98b58d3bace586134ed1787eb0bf8fa08b4c074ca8b8cc9cc2bc758145dcab",
+   5,
+   "research"
+  ],
+  "MPSFiniteFFStateExistence": [
+   "50d4895f9a450bfb036f117fda5ffcbb6e8196a051186a2646d126c3802e4ce9",
+   2,
+   "research"
+  ],
+  "MPSPeriodicExcitationEnergyGap": [
+   "f67b5ec9adf3a7b3a6c2a9c2dc77557455ec9667971c33cdb9e8c514c4301716",
+   2,
+   "research"
+  ],
+  "MPSPeriodicExcitationProjection": [
+   "6eb0f375ca3a985b036c70bfc90b0bae4e6d5319344b711148d7be76ba06a7e3",
+   2,
+   "research"
+  ],
+  "MPSEndpointEmission": [
+   "343c45bae9813530ea00f7d1ee34f946e8508055187fc7d1a2c055209ca3a88d",
+   4,
+   "research"
+  ],
+  "MPSRawTauEnergyUpper": [
+   "d7e51582fd964d763feb61aeda4bd018fb7843eeb811d1603510fcd68869ff2e",
+   3,
+   "research"
+  ],
+  "MPSGlobalBondIdentification": [
+   "a088758c944cd5ef7176dd2a734f09c717c8141ecaf13319c924a85ca9ea3d78",
+   3,
+   "research"
+  ],
+  "MPSPhysicalLocalEnergy": [
+   "870171e5e2c867b2b2e252098e2d1fe6df5633788808690f9c0dff67c9519f28",
+   6,
+   "research"
+  ],
+  "MPSFiniteLocalVariance": [
+   "0908dbd23ab83916ce42d8f57c7aff4c19394a6fba8aeddd03b72d7823277e92",
+   4,
+   "research"
+  ],
+  "MPSCoreEmissionEnergy": [
+   "5c3b6c14a0ad781772b1c3ce6739de8109ded1e7704deaf49f55eb7dd694b403",
+   4,
+   "research"
+  ],
+  "MPSLocalGroundCriterion": [
+   "ac903161101045f50b3ad88b4390dc147093f854cd23fa1fdf987c91f5ae882e",
+   3,
+   "research"
+  ],
+  "MPSSourceMatrixUnitFormula": [
+   "a87ffef7712b49e57fa44b88a80f47c8dfe0feb27356ac1f2d93730d9ac06e7d",
+   2,
+   "research"
+  ],
+  "MPSGNSQuadraticGap": [
+   "7e012c7ff21bd0bcc5cd9c3d46b93335853de19d95e5590898104479cb923ab9",
+   6,
+   "research"
+  ],
+  "MPSGroundUniquenessTransfer": [
+   "422c4dbdd341af2c3d062c2a0c9ac694028a262a2efa9d6f0b655136a64c11ab",
+   2,
+   "research"
+  ],
+  "MPSPhysicalDerivationPlacement": [
+   "ba504f426aae880e2964e390d7efebca21d0b07f9aee3b77a78472cbc9397ddb",
+   1,
+   "research"
+  ],
+  "MPSResolventGraphCoreCriterion": [
+   "776c88b4464b7ad72f7314af9316198edd9b1ee457d48b6ff14a44a0057c62ec",
+   1,
+   "research"
+  ],
+  "MPSPreparedGNSGap": [
+   "06c27a15ccb2da46eabf2f8339579f0fca3f8bb1a3ec34f25bfd75e4e2499314",
+   1,
+   "research"
+  ],
+  "MPSCoreInterfaceEnergyLocalization": [
+   "2f425d81e14a14825bb680b25675a4720deef6400d0aa8297a10a16a67001746",
+   5,
+   "research"
+  ],
+  "MPSEmittedCoefficient": [
+   "3de11ef2c4789b5eff29d03924684ecd24e3d315c2f2f8b8bab4efd137bb8073",
+   5,
+   "research"
+  ],
+  "MPSGNSCoreEnergy": [
+   "0e331f20eb2deda109edcf9cc98e753c78766f2f44fcee6838fbe85c3ceba660",
+   2,
+   "research"
+  ],
+  "MPSPreparedEnergyEquivalence": [
+   "6c987d8cda7833e2af6db30f340f5c0825be459f92d96c4a9201e97db89616b1",
+   4,
+   "research"
+  ],
+  "MPSMixedPreparedEnergy": [
+   "335793872e47b4ddeca7fb95e6215b35142c9cc1167b43e8c5bd59ad5e52a635",
+   7,
+   "research"
+  ],
+  "MPSActualGNSEnergyBounds": [
+   "3f341405a81bc7fc4d1c6a079cb6e7da983a3f282fffa05b5a5506f9d733224f",
+   3,
+   "research"
+  ],
+  "MPSFixedBufferPositiveWeight": [
+   "f0ae0dfd3fe59c047b18f2e761b7e2874cf907c3f7d2b026fdf7c0effed193f4",
+   2,
+   "research"
+  ],
+  "MPSNoUnboundedRawZero": [
+   "1c3bfebc7a10c67a7af87d26e0e1a353998079ec5f85c0f471a7096b1b75d67c",
+   1,
+   "research"
+  ],
+  "MPSCanonicalStrictBeta": [
+   "c197eb8646608044f4f590697fc6ff4307dd2b0c7b76182e0e992dbaa7678ad5",
+   2,
+   "research"
+  ],
+  "MPSManuscriptStrictBeta": [
+   "b5bfcdc727f2bda31dd67284dd94d358f4c60c4ca3e5682de1105f4eaab8fd94",
+   2,
+   "research"
+  ],
+  "MPSPeriodicCertificatePlacement": [
+   "08ff4fc5962e027edfe77672ebeb9ada5ec886d0507670c7695c4123156d035b",
+   3,
+   "research"
+  ],
+  "MPSPeriodicBlockRotation": [
+   "7028edf877cdd115300aebee17c3ee792cd08ec72a5f137767927359d6aee1f2",
+   5,
+   "research"
+  ],
+  "MPSPeriodicCoboundary": [
+   "152d76cc8477270e519673f2641c3689b05dab93b483cb3fa67d91d3da79f0d8",
+   5,
+   "research"
+  ],
+  "MPSPeriodicTranslationCounts": [
+   "8d640047b843c0c5e523401fd69dcfb5babe78e3320214a8ade2757f1e9b6cc7",
+   5,
+   "research"
+  ],
+  "MPSPhysicalCanonicalComparison": [
+   "d1b97ecc8fa4159969a2edb0e8d3699daf5739f58e2edcac3f9a0abcf2d3a34b",
+   3,
+   "research"
+  ],
+  "MPSPeriodicPolynomialGeometry": [
+   "ce8c6ec54783b2f231a44538938437725d10be023224c446e54ea5d49429e26a",
+   4,
+   "research"
+  ],
+  "MPSPeriodicCorrelationCounting": [
+   "ffe3757d262d95cbd9dd0161763ddceb40329f81a4e88ed880381aa089157d93",
+   6,
+   "research"
+  ],
+  "MPSConservativePeriodicSDP": [
+   "3f8b531385dbb238ac10b04131b5f1accb80f9e5779b23b2c237daff30afd0e1",
+   7,
+   "research"
+  ],
+  "MPSConservativeSoundness": [
+   "e7fc04bac66cf77bdba691646064ff7a2a9ad278af67205d4640d883b82b7e8f",
+   5,
+   "research"
+  ],
+  "MPSPeriodicKernelComparison": [
+   "6d14f07264dd6c398f31828b7f7cfc273b12dd55bde49c6c5777ac184ad57f34",
+   4,
+   "research"
+  ],
+  "MPSCanonicalPeriodicSupport": [
+   "7332a61c762aeaba7afc0011913f7d9e7aa354bd8063f90886fc11f575ab42ce",
+   4,
+   "research"
+  ],
+  "MPSConservativeThermodynamicLower": [
+   "7703486820bbc7e5ea74c92aa12bc37f24a3203c0c9233f0406e277734cbd937",
+   2,
+   "research"
+  ],
+  "MPSPeriodicBoundaryRigidity": [
+   "bc54b80f1f9be2bc616496b2e56dc2a66a13c969407527b724e59f71c7e2d49a",
+   3,
+   "research"
+  ],
+  "MPSRawPrimalPositivity": [
+   "0f26ff726c367ebef6616a196755a3bcde9c99d8877f0bdded221479c443399c",
+   5,
+   "research"
+  ],
+  "MPSOriginalEventualUniqueness": [
+   "d82789513f8029eceabe78d272252c1768b00ff4872927f320f6486dd0cb8278",
+   1,
+   "research"
+  ],
+  "MPSRawWeightedBoundary": [
+   "e643951af35fd41398c344e885bcb9577f0c50f754829a4ffac20dffc53ec645",
+   3,
+   "research"
+  ],
+  "MPSRawExplicitFeasibility": [
+   "e1ee6312b3eab61f6412e1740ed53ebc4ffbf262af12937ff74937124f9b1121",
+   4,
+   "research"
+  ],
+  "MPSRawSDPLinearCoordinates": [
+   "d3e8a8385b8d6760371251640b22f71e9cb69c2a3e913be3cf215a13f395c579",
+   9,
+   "research"
+  ],
+  "MPSRawStrongDuality": [
+   "961bb8e21ef9442ce8a3f2ccb6d40eb737a01913c252f7d47c7cffadf5641c46",
+   3,
+   "research"
+  ],
+  "MPSRawNearOptimalFace": [
+   "8cead3c444e16ddacfd95efa94d7adbc5eeb30f4bbd7af261f7525af969de80e",
+   5,
+   "research"
+  ],
+  "MPSPeriodicPositiveEnergyRatio": [
+   "acc9ca678f4fe772d87abdb471d09d58fb8a1ec6fafa77c2f60c25b27f65b9b7",
+   3,
+   "research"
+  ],
+  "MPSRawMomentTransport": [
+   "74694ba68d03619108012bbdbc411d76b38f03a33556dd5cd251a1274918c017",
+   4,
+   "research"
+  ],
+  "MPSRawPairPlacement": [
+   "8b92443fb800309ea77a9b63c7a83e4741f98bcbe74fe4b5a065ec239f73c351",
+   5,
+   "research"
+  ],
+  "MPSPairDistanceCounting": [
+   "b5f26510dda06f46197455aef4af33ce85ba534e020d6f989fb7491cac54a5a0",
+   4,
+   "research"
+  ],
+  "MPSRawCorrelationMoments": [
+   "ebe37b3494c182e8c330deb3b69dbf08362158de60dc52da237844e62ccf871b",
+   6,
+   "research"
+  ],
+  "MPSSecondMomentScalar": [
+   "43da87e03caf94e64db07b7e9043c2af2cb07499813d408bf1f7a255161415bd",
+   2,
+   "research"
+  ],
+  "MPSRawSecondMomentBound": [
+   "ac9818998b54f6eac2332e5f75bd86230d3f30ade053c425e2734ab9d27d8e4f",
+   5,
+   "research"
+  ],
+  "MPSRawFixedCertificate": [
+   "03e7356fa63bfb82d724e46c6f003034389caad8e80992aba20318296abba70d",
+   3,
+   "research"
+  ],
+  "MPSRetainedPenaltyScalar": [
+   "634caacb09359801c93501ef891dd57e347fc24e847bd5e78d0254d703fd398f",
+   1,
+   "research"
+  ],
+  "MPSRawBufferPenalty": [
+   "8fabe7e1b701aa59be431e097e15283203d4744d04b7a2fd496919ccc1c1a07b",
+   3,
+   "research"
+  ],
+  "MPSPositiveEnergyComponent": [
+   "c2aee43fc33effd9c3a92b5cb12c8564edfb5556486d1551d7815ddecced51f0",
+   4,
+   "research"
+  ],
+  "MPSRawBufferFaceTransport": [
+   "a37c816d8cd129962be564290f524af241bb1936f0445e4e4ce77c24c3ffef5f",
+   4,
+   "research"
+  ],
+  "MPSModelBufferMoments": [
+   "c816e7d91a8aec61798387eaf6b06897991e9b15ab33966f882c009e1c700926",
+   1,
+   "research"
+  ],
+  "MPSNestedPenaltyTrace": [
+   "2a5fe9773db0f6180675b502e8894cf77cbd6538e001a69c4849019e462bd6ca",
+   3,
+   "research"
+  ],
+  "MPSGeneralBufferEffectiveMoments": [
+   "a43ea9f4d974aa973e47cc788a6feb8eb1d601dc7c87943996a63926e03754f3",
+   5,
+   "research"
+  ],
+  "MPSOldCompleteMoments": [
+   "930d10342d5ecae5087675ddbf3a995e612a134617136d9b13682b4fede4b2cb",
+   4,
+   "research"
+  ],
+  "MPSProjectionHilbertSchmidt": [
+   "4e3d9c8e2a99ebc414332a4a75e98e3ffa2de29bbe990080131105e5f745c760",
+   8,
+   "research"
+  ],
+  "MPSPositiveProjectionBounds": [
+   "8c48782379563da5bd8d6ff2b2c048a852c629fbb46eb36c1737662697b6f046",
+   5,
+   "research"
+  ],
+  "MPSActualPenaltyDomination": [
+   "664525c8fc11a751cae68701880fac5d61138e88625b90fa691761a9ea503113",
+   3,
+   "research"
+  ],
+  "MPSActualRetainedProjection": [
+   "08068b358f12502530dc2764ebfeadf66a8068b9e62e51f015271df42c9cf7d5",
+   2,
+   "research"
+  ],
+  "MPSActualProjectionCapDerived": [
+   "23e668f1410c4bcf0e1bdceb7641ebb28b9fba7f1e6d24b749df5c5e5879e634",
+   1,
+   "research"
+  ],
+  "MPSFinitePlacedEndpoint": [
+   "2d397692d001f3e0b43923a7081ff07da29e665bb0492e11773667a5f4f9bd9b",
+   6,
+   "research"
+  ],
+  "MPSProjectedFirstMomentUpper": [
+   "5f620a5b8137f56c2cbdf9095f6ccdf7317b36f752bb1ed1d5c63ed04a320268",
+   4,
+   "research"
+  ],
+  "MPSFiniteOutsidePhysical": [
+   "3634d09d40f01443f005dc52ec002cb07d2e6331be727d4690588eb3646f6799",
+   7,
+   "research"
+  ],
+  "MPSBoundaryDefectTrace": [
+   "df64d292649b0a71ca0fa523536c4bc3b6ca1481b1f5ea20a1cb5137ddbd7e6a",
+   1,
+   "research"
+  ],
+  "MPSFiniteCorePhysical": [
+   "f10091a51de30049969cac146aca8f3ea7abc02cc9e52049f459d1e07adfc5af",
+   9,
+   "research"
+  ],
+  "MPSFiniteOutsideFF": [
+   "d81877af8b29c1767d9a9b225ef238e28ea9c9e963c1ff1df776ba7f299aa599",
+   4,
+   "research"
+  ],
+  "MPSFiniteTauCoordinates": [
+   "fdc0bb987008ba4ee3bba5b5927cccd28d7c7ebec7c838b0d466423078665916",
+   5,
+   "research"
+  ],
+  "MPSPeriodicCoreCoordinates": [
+   "de670b21166850a4ba090e8222b911ef4a06f7d7ef7f616412a28e4f7e851d3b",
+   7,
+   "research"
+  ],
+  "MPSPairedUpperOrder": [
+   "97c77436748998231bddb5f7c5ec97b79aca4346c885c2987f5d408ca0f92521",
+   4,
+   "research"
+  ],
+  "MPSPeriodicBlockBondSum": [
+   "ff5c97b56df1d4d9da23586b6bf700a435bd370478b760a5f22b25311ba7a36d",
+   6,
+   "research"
+  ],
+  "MPSTruePeriodicDecomposition": [
+   "fe64fa0534c9c9dd215f43979bdd24dbd0350cb326f4a1a76c7e00e534cc6233",
+   3,
+   "research"
+  ],
+  "MPSTruePeriodicMoments": [
+   "47cea201a9b3bf51184d9ba3fbe6f58377746a5304d91802897260f46e241236",
+   4,
+   "research"
+  ],
+  "MPSOldNewMomentRatio": [
+   "b50b6eefbd7f5953d2bdd359bb235265f77167f775566e209a94295014446e52",
+   5,
+   "research"
+  ],
+  "MPSActualPeriodicGluing": [
+   "f795832d3f5d7ed6ffe06164602488bea45b12acb9b1ab5f1efb29e6336d7d79",
+   4,
+   "research"
+  ],
+  "MPSCorePositiveProbe": [
+   "0dc2ce655a8d7736d16dd3bc256ce1eeee0447820265abe3dde3c0d90a45d4a7",
+   4,
+   "research"
+  ],
+  "MPSModelUniformRcalCap": [
+   "e23eeaabe389244d08bb77b3cf2e4916a1a61d2212a50e3e3228dcbd88ba7bcd",
+   3,
+   "research"
+  ],
+  "MPSBufferFilterPhysicalGluing": [
+   "a521da1d11e47499d2f076218ba5e7f91cb25c9bb7be5139b10d14091566fa7d",
+   4,
+   "research"
+  ],
+  "MPSQuantifiedGramGluing": [
+   "5df947dd45c272cca18350d546e536b961869deac1ab3d257d12d0fad5e531fb",
+   3,
+   "research"
+  ],
+  "MPSRawUniformReverseBound": [
+   "1c203c9992dba0cbbd36c918a5d7b2fae4cf7c18d93fd5f0e75026467428d603",
+   1,
+   "research"
+  ],
+  "MPSLogarithmicGramTail": [
+   "d984c3abbee449c6279177cb9ed26ed4e91730fc50ea4a72ec42dbbfa38dc867",
+   2,
+   "research"
+  ],
+  "MPSReverseErrorScales": [
+   "931403dc70175ee0c9f63e3653d7131254c7787da82d6733b0839376dd2236df",
+   3,
+   "research"
+  ],
+  "MPSUniformBracketLimits": [
+   "e93fa4e02895295f9bcb2bdc569347c6b80626d7cb84b704602bcf0119712acf",
+   2,
+   "research"
+  ],
+  "MPSLogarithmicBufferScales": [
+   "5973181b0e0b4b7792975afe16ca08ec56882b76ce2cb0106b2ab5ece3f815ff",
+   2,
+   "research"
+  ],
+  "MPSQuantitativePenaltyBalance": [
+   "65098cec6012ec518f3a5070888ec19dd54485d74ca057a2698e52eaf8e76fc5",
+   3,
+   "research"
+  ],
+  "MPSRawAdditiveReverse": [
+   "8e088333cf382835b1afbfc0b95ce4ca70660f24a433912eca855efd8946192c",
+   2,
+   "research"
+  ],
+  "MPSPenaltyScaleAdmissibility": [
+   "dba40e0eeb69221def993e02d256d29c25b68c7705f93c3c13c8428e2d3e3032",
+   3,
+   "research"
+  ],
+  "MPSOriginalOrdinaryLimits": [
+   "0d12f9a086c2faa1ea6a797d73109c6c0ab35b0dbc3250458c6a52ecffefdcd5",
+   2,
+   "research"
+  ],
+  "MPSUniformRateScalar": [
+   "4f1ef0780ee943e2b3bcb41773e275d6aa59d874ae1587d0aaf34eb43211f987",
+   1,
+   "research"
+  ],
+  "MPSBufferedCoercivity": [
+   "6a995348949584d49f9fe9a5cad1e783176eff5918996e7be764ab0409304524",
+   1,
+   "research"
+  ],
+  "MPSOriginalNumericalInputs": [
+   "7610de48d2efd6b26e1e53fb1c703eb368ddb4647f9b7276a311059a95d5a358",
+   3,
+   "research"
+  ],
+  "MPSActualBoundaryDefectControl": [
+   "864531e670af2f8ccb488987dc2259faae179c3a86db79cdcf4ab4b870e9ef1c",
+   2,
+   "research"
+  ],
+  "MPSLinearRawBuffer": [
+   "56a70e362db581b3c649081e55d794a53197ffc51f34ccfe26f2b51608a76af4",
+   3,
+   "research"
+  ],
+  "MPSModelLinearBuffer": [
+   "e8854ca4f85dead4cef80948ba2acefa890fa47fb416149e5df945f93f0d1d06",
+   2,
+   "research"
+  ],
+  "MPSGeometricReverseBudget": [
+   "b75e635dc20d262ad380e254bf273fbda4ac09938cd54a32791833b2739ec9ec",
+   1,
+   "research"
+  ],
+  "MPSQuantitativeReverseBudget": [
+   "37910ef290d428f0fdb9d776aee55352c8faea88b63ee016c166bdc7b11c76df",
+   1,
+   "research"
+  ],
+  "MPSOriginalBondRate": [
+   "91be5cc4e42119993aa0be7703a8f2a168e8d579712a30716de741633f31565e",
+   1,
+   "research"
+  ],
+  "MPSOriginalUniformBondRate": [
+   "ea921c725ee0328a92497df67aec9c5acd1bbd6c287be1b58774e1609a9dd2f4",
+   1,
+   "research"
+  ],
+  "MPSOriginalQuantitativeConvergence": [
+   "79ad2a252599b2a4b628c8268079aeab0cf4876eae3ed1c007424c46a166ab57",
+   2,
+   "research"
+  ],
+  "MPSOriginalUniformConvergence": [
+   "baa06cc43bbda22bbc7f8f4dad7a37a86215b993ae096be180702aede9bb914b",
+   2,
+   "research"
+  ],
+  "MPSRawAuxiliaryGroundConstraint": [
+   "7034341864e214857e4179d73243f2ce27a8b6abe0a8808c98ea01915cb0a07d",
+   4,
+   "research"
+  ],
+  "MPSPointwiseAuxiliaryFace": [
+   "100170b31f0c516fac3a7f8a992c78c6c33fbf3a6fcfcc2f4be1c8b162e2d363",
+   3,
+   "research"
+  ],
+  "MPSRawMPSLevelEquivalence": [
+   "d403dada4a354d37440036ae175b9cfb476897af958b94d03f94bf1e49b8aca9",
+   3,
+   "research"
+  ],
+  "MPSEndpointHierarchy": [
+   "ff74507d2d4e4edaffdedfbfa6e6e5cad619820cac8f72762bbfff61c1e6738d",
+   3,
+   "research"
+  ],
+  "MPSEndpointInterlacing": [
+   "f1ef98dc80d1016dc5891369ca60deebc7a31095ef6f63ccb1db878644fee922",
+   3,
+   "research"
+  ],
+  "MPSEndpointMPSQuotient": [
+   "7d6b0d739e2a4cf84110b13b50efa5b122fac97624727a3ecda2e79fff94b9a2",
+   3,
+   "research"
+  ],
+  "MPSHierarchyConvergenceTransfer": [
+   "f3551cc47530fff0915a31263f65b8242f8236566ddf86a893bdaf3b37c856cc",
+   1,
+   "research"
+  ],
+  "MPSOriginalMainTheorem": [
+   "51d91586c20e2c0f246e5a2e7f6cc477712ae22d7a190bd2fa53a9fb14883c11",
+   1,
+   "research"
+  ],
+  "MPSMainBaselineClosure": [
+   "335ae241c1b57cd184db1c1c92b56b2bb879c92ccfdf82833b4d8fd39c511d19",
+   2,
+   "research"
+  ],
+  "MPSMainCommonThreshold": [
+   "082cd23c5d8bfdec61aa10941399348da58935d20df4d7d109dddf72c4befc11",
+   1,
+   "research"
+  ],
+  "MPSRepresentationMain": [
+   "cef0d9f4f1272990f7b3038cd206cabd1c7a342a855285964ea9db8ff1f6c5b8",
+   1,
+   "research"
+  ],
+  "MPSIdentifiedSourceGap": [
+   "1d6de71675c1681dc7c2460e7c4db96179cc2aa671473c939d66f03f8b23c9ff",
+   1,
+   "research"
+  ],
+  "MPSPositiveBlockMain": [
+   "268eb7740325974549bff17325f06676800cc29cfd9a2b23b4a8e86a6e875d4f",
+   1,
+   "research"
+  ],
+  "MPSSourceCanonicalState": [
+   "315126d7c320a8643671373cdd00ecdcc1e65aff3dba3aad162b42a20f38b36c",
+   1,
+   "research"
+  ],
+  "MPSUnitalMainNoDensity": [
+   "c916a3e6786bca3669269dc31db7258aaa0cf76dd59a82c94f797111c235e735",
+   1,
+   "research"
+  ],
+  "MPSPublishedSourceMain": [
+   "eac0ce9a0800dc30a24e8546765fb29e5f480e11356ba250d5363f020360a0ed",
+   2,
+   "research"
+  ],
+  "MPSUnscaledSourceState": [
+   "eb8540a14ec1a56d6dc2f63938a267be28e16cd2ac12aaf12f64c88a1e76d575",
+   1,
+   "research"
+  ],
+  "MPSBareSupportMain": [
+   "14960a4a7e6d9e48a0e7dadd913e5219876eeea2e1130fcca934a655f58e9d7d",
+   1,
+   "research"
+  ],
+  "MPSUnscaledPublishedMain": [
+   "24c823700d48dd25c6472617f4defabb501de4312f9f51d39ce45652e36f798d",
+   1,
+   "research"
+  ],
+  "MPSAbstractStateMain": [
+   "e597d2e2d3ada40fafe749c3ca092c54ffba91a505e279e0d43c824e4fdfc8f9",
+   1,
+   "research"
+  ],
+  "MPSFaithfulPresentationStateBridge": [
+   "d147336a58c10e883d85e0ebb214ff0d8dc74c11c34d0f3a32998fb9424ca7d9",
+   2,
+   "research"
+  ],
+  "PrescribedGamma": [
+   "cc010ad601e2b68e8dd01ed7bea7d3e33012f899518aa683ac57a52abe4bd0dc",
+   4,
+   "extension"
+  ],
+  "PottsPolynomial": [
+   "af90e40c358f2ed732b58ee630947f10213f5fc948e24b965ca3e4a5c1cb4ba6",
+   4,
+   "extension"
+  ]
+ },
+ "checker": "7fc900ec04fc52cf33cbd0a35373322e45a38ba4ecdfa1f91020f586eb938811",
+ "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+}

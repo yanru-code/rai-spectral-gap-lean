@@ -1,0 +1,3 @@
+# Preserve the released bytes on every platform, including existing mixed line endings.
+* -text
+

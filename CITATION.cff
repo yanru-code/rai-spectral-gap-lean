@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the paper below when using this Lean companion."
+type: software
+title: "Lean companion to Optimal Potts-Chain Redecompositions and a Convergence Rate for the Spectral-Gap Hierarchy of Rai et al."
+authors:
+  - family-names: "Liao"
+    given-names: "Yen-Ju"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Optimal Potts-Chain Redecompositions and a Convergence Rate for the Spectral-Gap Hierarchy of Rai et al."
+  authors:
+    - family-names: "Liao"
+      given-names: "Yen-Ju"
+  journal: "alphaXiv AI Track"
+  year: 2026
+  month: 12
+  date-released: "2026-12-30"
+  doi: "10.83249/zjv8-wc17"
+  url: "https://www.alphaxiv.org/abs/2612.potts-chain-spectral-gap-hierarchy"

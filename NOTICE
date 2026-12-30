@@ -1,0 +1,50 @@
+Source attributions for the spectral-gap Lean companion
+
+The six modified files listed below derive from LionSR/QICLean at
+https://github.com/LionSR/QICLean/tree/66c722100a6908b85555b5c7f8304d989d7a5a27
+Apache License 2.0 applies. See LICENSE, the notices at the start of each
+file and the upstream author and copyright lines that follow them.
+
+Local file                                     Upstream path below QICLean/
+B22BrouwerProduct.lean                          Analysis/FixedPoint/BrouwerProduct.lean
+B22CompactConvexFixedPoint.lean                 Analysis/FixedPoint/CompactConvexFixedPoint.lean
+QFaceFrobenius.lean                             Analysis/Norm/FrobeniusHilbert.lean
+QFaceHermitianCone.lean                         Analysis/Optimization/HermitianMatrixCone.lean
+QICLean/Algebra/Matrix/MatrixAux.lean           Algebra/Matrix/MatrixAux.lean
+QICLean/Analysis/Optimization/ConicProgram.lean Analysis/Optimization/ConicProgram.lean
+
+These local adaptations retain the TNLean and QICLean credits. The source
+headers identify the changes to the imports, extracts, compatibility
+adjustments and axiom queries for each file.
+
+The following files use the MIT-licensed work of Math_XMUM (2025).
+The license and copyright notice are included in LICENSES/MIT-Math_XMUM.txt.
+Source tree with the corresponding filenames:
+https://github.com/LionSR/Brouwer/tree/439aaeb9caa7a7f943f9e72afc77751cbc5b0098/Gametheory
+
+  Gametheory/Brouwer.lean
+  Gametheory/Brouwer_product.lean
+  Gametheory/Scarf.lean
+
+The local files include compatibility changes. Downstream users should
+preserve the MIT text as well as the applicable Apache notices. Lean,
+Mathlib and the other packages in lake-manifest.json are installed
+separately under their respective terms.
+
+Additional proof sources and acknowledgements
+
+MPSIntersection.lean adapts the overlap and extension argument to the
+local Euclidean word representation. Its module header identifies the
+adaptation. MPSWordSpan.lean cites the trace-pairing method in the same
+source. MPSCompactInvariantFixedPoint.lean credits the Cesaro argument
+in the second source. These files do not require external imports of
+the two upstream modules.
+
+  https://github.com/LionSR/TNLean/blob/cea806066722e1326da5f595a78e848f20f52a53/TNLean/MPS/Tensor/GroundSpace/IntersectionProperty.lean
+  https://github.com/LionSR/QICLean/blob/66c722100a6908b85555b5c7f8304d989d7a5a27/QICLean/Channel/FixedPoint/MeanErgodic/Cesaro.lean
+
+Both source files carry the following attribution:
+
+Copyright (c) 2025 TNLean contributors. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: TNLean contributors
